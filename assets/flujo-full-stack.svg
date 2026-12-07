@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 148" width="720" height="148">
+  <defs>
+    <linearGradient id="forest" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#10291f"/>
+      <stop offset="1" stop-color="#183b2c"/>
+    </linearGradient>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r=".8" fill="#d9edab" opacity=".26"/>
+    </pattern>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .trace {
+        stroke-dasharray: 100;
+        animation: draw .62s cubic-bezier(.45, 0, .35, 1) both;
+      }
+      .trace-next { animation-delay: .52s; }
+      .node { animation: reveal .45s ease-out both; }
+      .node-api { animation-delay: .42s; }
+      .node-data { animation-delay: .96s; }
+    }
+    @keyframes draw { from { stroke-dashoffset: 100; } to { stroke-dashoffset: 0; } }
+    @keyframes reveal { from { opacity: .14; } to { opacity: 1; } }
+  </style>
+  <rect x=".5" y=".5" width="719" height="147" rx="13" fill="url(#forest)" stroke="#496851"/>
+  <rect x="1" y="1" width="718" height="146" rx="12" fill="url(#grid)"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2">
+    <path d="M218 74h34l13-16h25" stroke="#527652"/>
+    <path d="M430 74h34l13 16h25" stroke="#527652"/>
+    <path class="trace" d="M218 74h34l13-16h25" pathLength="100" stroke="#d7ed9f"/>
+    <path class="trace trace-next" d="M430 74h34l13 16h25" pathLength="100" stroke="#d7ed9f"/>
+  </g>
+  <g font-family="system-ui, sans-serif" font-size="19" font-weight="650" fill="#edf2e8">
+    <g class="node">
+      <rect x="78" y="44" width="140" height="60" rx="8" fill="#1a3629" stroke="#779665"/>
+      <rect x="96" y="66" width="21" height="15" rx="2" fill="none" stroke="#d7ed9f" stroke-width="1.7"/>
+      <path d="M96 70h21" stroke="#d7ed9f" stroke-width="1.7"/>
+      <text x="128" y="80">Interfaz</text>
+    </g>
+    <g class="node node-api">
+      <rect x="290" y="44" width="140" height="60" rx="8" fill="#1a3629" stroke="#779665"/>
+      <path d="m341 67-6 7 6 7m10-14 6 7-6 7" fill="none" stroke="#d7ed9f" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="367" y="80">API</text>
+    </g>
+    <g class="node node-data">
+      <rect x="502" y="44" width="140" height="60" rx="8" fill="#1a3629" stroke="#779665"/>
+      <g fill="none" stroke="#d7ed9f" stroke-width="1.7">
+        <ellipse cx="535" cy="68" rx="9" ry="3.5"/>
+        <path d="M526 68v12c0 4.7 18 4.7 18 0V68m-18 6c0 4.7 18 4.7 18 0"/>
+      </g>
+      <text x="554" y="80">Datos</text>
+    </g>
+  </g>
+</svg>
