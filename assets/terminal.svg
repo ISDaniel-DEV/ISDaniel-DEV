@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="677" viewBox="0 0 640 677">
+  <view id="inicio" viewBox="0 0 640 166"/>
+  <view id="rootapay" viewBox="0 166 640 84"/>
+  <view id="desigbay" viewBox="0 250 640 84"/>
+  <view id="planner" viewBox="0 334 640 84"/>
+  <view id="tecnologias" viewBox="0 418 640 142"/>
+  <view id="portfolio" viewBox="0 560 640 30"/>
+  <view id="linkedin" viewBox="0 590 640 27"/>
+  <view id="contacto" viewBox="0 617 640 60"/>
+  <defs>
+    <linearGradient id="boton" x2="0" y2="1">
+      <stop stop-color="#676767"/>
+      <stop offset="1" stop-color="#808080"/>
+    </linearGradient>
+  </defs>
+  <style>
+    text { font: 16px ui-monospace, "Cascadia Mono", "Liberation Mono", monospace; fill: #f0f8ff; }
+    .titulo { font-family: system-ui, sans-serif; font-size: 15px; }
+    .comando { font-weight: 700; }
+    .usuario { fill: #49d06f; }
+    .ruta { fill: #c3a7ff; }
+    .enlace { fill: #ffcfea; font-weight: 700; text-decoration: underline; }
+    .categoria { fill: #efb8dc; }
+    @media (prefers-reduced-motion: no-preference) {
+      .cursor { animation: parpadeo 1.1s steps(1, end) 4; }
+    }
+    @keyframes parpadeo { 55%, 100% { opacity: 0; } }
+  </style>
+  <rect width="640" height="677" rx="8" fill="#511938"/>
+  <path d="M8 0h624a8 8 0 0 1 8 8v29H0V8a8 8 0 0 1 8-8" fill="#4d4d4d"/>
+  <circle cx="20" cy="18.5" r="6" fill="#d33b3b"/>
+  <circle cx="38" cy="18.5" r="6" fill="url(#boton)"/>
+  <circle cx="56" cy="18.5" r="6" fill="url(#boton)"/>
+  <text class="titulo" x="76" y="24">isaac@linux:~</text>
+  <g transform="translate(24 0)">
+    <text class="comando" y="72"><tspan class="usuario">isaac@linux:</tspan><tspan class="ruta">~</tspan>$ whoami</text>
+    <text y="101" font-weight="700">Isaac Serban · Desarrollador full stack</text>
+    <text y="128">Estudié Desarrollo de Aplicaciones Web. Trabajo con</text>
+    <text y="150">interfaces, APIs y despliegues.</text>
+
+    <text class="comando" y="190"><tspan class="usuario">isaac@linux:</tspan><tspan class="ruta">~</tspan>$ ls ~/proyectos</text>
+    <text class="enlace" y="218">Rootapay Wallet</text>
+    <text y="242">Web corporativa e integración de Pomelo en el backend.</text>
+
+    <text class="enlace" y="276">DesigBay</text>
+    <text y="300">Mi proyecto final de grado, una galería de diseños web.</text>
+    <text y="322">Spring Boot, Node.js, MySQL, Docker y Kubernetes.</text>
+
+    <text class="enlace" y="360">AI Productivity Planner</text>
+    <text y="384">Tareas, planificación semanal y sesiones de enfoque.</text>
+    <text y="406">Proyecto personal en desarrollo.</text>
+
+    <text class="comando" y="441"><tspan class="usuario">isaac@linux:</tspan><tspan class="ruta">~</tspan>$ cat tecnologias.txt</text>
+    <text y="469"><tspan class="categoria">Frontend</tspan> · React, Next.js, TypeScript y Tailwind CSS</text>
+    <text y="493"><tspan class="categoria">Backend</tspan>  · Java, Spring Boot, Node.js y APIs REST</text>
+    <text y="517"><tspan class="categoria">Datos</tspan>    · PostgreSQL, MySQL y Prisma</text>
+    <text y="541"><tspan class="categoria">DevOps</tspan>   · Docker, Kubernetes, Azure y Git</text>
+
+    <text y="582"><tspan class="usuario">$</tspan> open <tspan class="enlace">portfolio</tspan></text>
+    <text y="608"><tspan class="usuario">$</tspan> open <tspan class="enlace">linkedin</tspan></text>
+    <text y="635"><tspan class="usuario">$</tspan> open <tspan class="enlace">contacto</tspan></text>
+    <text class="comando" y="658"><tspan class="usuario">isaac@linux:</tspan><tspan class="ruta">~</tspan>$</text>
+    <rect class="cursor" x="145" y="645" width="8" height="16" fill="#f0f8ff"/>
+  </g>
+</svg>

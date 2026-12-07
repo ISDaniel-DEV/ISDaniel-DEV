@@ -1,27 +1,8 @@
-# 👋 Hola, soy Isaac Serban
-
-Soy **desarrollador full stack** y me gusta seguir una idea desde lo que ve el usuario hasta el servicio que la hace funcionar. Estudié Desarrollo de Aplicaciones Web y he trabajado en interfaces, APIs y despliegues.
-
-<a href="https://sdaniel.vercel.app/"><img src="./assets/flujo-full-stack.svg" alt="Del frontend a los datos pasando por la API. Abrir mi portfolio." width="720"></a>
-
-[🌐 Portfolio](https://sdaniel.vercel.app/) · [💼 LinkedIn](https://www.linkedin.com/in/isaac-serban-5121b6279) · [✉️ Contacto](https://sdaniel.vercel.app/contacto.html)
-
-## 🚀 Proyectos destacados
-
-### 💳 [Rootapay Wallet](https://rootapay.com/)
-
-Desarrollé la web corporativa y trabajé en el backend de la plataforma financiera, con gestión de empresas, usuarios y roles e integración con la API de Pomelo. [Ver mi aportación](https://sdaniel.vercel.app/#proyectos).
-
-### 🎨 [DesigBay](https://github.com/ISDaniel-DEV/PFC-k8s)
-
-Mi proyecto final de grado. Una galería para publicar, buscar y descargar diseños y componentes web. Usa Spring Boot, Node.js y MySQL, con despliegue documentado en Docker Compose y Kubernetes.
-
-### 📅 [AI Productivity Planner](https://github.com/ISDaniel-DEV/ai-productivity-tracker)
-
-Proyecto personal en desarrollo. Una aplicación web para organizar tareas, planificar la semana y preparar sesiones de concentración.
-
-## 🛠️ Tecnologías
-
-- **Frontend** · React, Next.js, TypeScript y Tailwind CSS
-- **Backend y datos** · Java, Spring Boot, Node.js, APIs REST, PostgreSQL, MySQL y Prisma
-- **Infraestructura** · Docker, Kubernetes, Azure y Git
+<div><img align="top" width="640" height="166" src="./assets/terminal.svg#inicio" alt="isaac@linux:~$ whoami. Soy Isaac Serban, desarrollador full stack. Estudié Desarrollo de Aplicaciones Web y trabajo con interfaces, APIs y despliegues."></div>
+<div><a href="https://sdaniel.vercel.app/#proyectos"><img align="top" width="640" height="84" src="./assets/terminal.svg#rootapay" alt="Proyectos. Rootapay Wallet. Desarrollé la web corporativa e integré la API de Pomelo en el backend. Ver mi aportación."></a></div>
+<div><a href="https://github.com/ISDaniel-DEV/PFC-k8s"><img align="top" width="640" height="84" src="./assets/terminal.svg#desigbay" alt="DesigBay. Mi proyecto final de grado. Una galería de diseños web con Spring Boot, Node.js y MySQL, con despliegue en Docker y Kubernetes. Ver repositorio."></a></div>
+<div><a href="https://github.com/ISDaniel-DEV/ai-productivity-tracker"><img align="top" width="640" height="84" src="./assets/terminal.svg#planner" alt="AI Productivity Planner. Proyecto en desarrollo para organizar tareas, planificar la semana y preparar sesiones de concentración. Ver repositorio."></a></div>
+<div><img align="top" width="640" height="142" src="./assets/terminal.svg#tecnologias" alt="Tecnologías. Frontend con React, Next.js, TypeScript y Tailwind CSS. Backend y datos con Java, Spring Boot, Node.js, APIs REST, PostgreSQL, MySQL y Prisma. Infraestructura con Docker, Kubernetes, Azure y Git."></div>
+<div><a href="https://sdaniel.vercel.app/"><img align="top" width="640" height="30" src="./assets/terminal.svg#portfolio" alt="Abrir mi portfolio"></a></div>
+<div><a href="https://www.linkedin.com/in/isaac-serban-5121b6279"><img align="top" width="640" height="27" src="./assets/terminal.svg#linkedin" alt="Abrir mi LinkedIn"></a></div>
+<div><a href="https://sdaniel.vercel.app/contacto.html"><img align="top" width="640" height="60" src="./assets/terminal.svg#contacto" alt="Abrir el formulario de contacto"></a></div>
