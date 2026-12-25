@@ -34,9 +34,9 @@
   <text class="titulo" x="76" y="24">isaac@linux:~</text>
   <g transform="translate(24 0)">
     <text class="comando" y="72"><tspan class="usuario">isaac@linux:</tspan><tspan class="ruta">~</tspan>$ whoami</text>
-    <text y="101" font-weight="700">Isaac Serban · Desarrollador full stack</text>
-    <text y="128">Estudié Desarrollo de Aplicaciones Web. Trabajo con</text>
-    <text y="150">interfaces, APIs y despliegues.</text>
+    <text y="101" font-weight="700">Isaac Serban · Fundador de SerbanTech</text>
+    <text y="128">Desarrollador Full-Stack y DevOps en Sagunto, Valencia.</text>
+    <text y="150">Webs y software a medida, APIs y despliegues.</text>
 
     <text class="comando" y="190"><tspan class="usuario">isaac@linux:</tspan><tspan class="ruta">~</tspan>$ ls ~/proyectos</text>
     <text class="enlace" y="218">Rootapay Wallet</text>
@@ -56,7 +56,7 @@
     <text y="517"><tspan class="categoria">Datos</tspan>    · PostgreSQL, MySQL y Prisma</text>
     <text y="541"><tspan class="categoria">DevOps</tspan>   · Docker, Kubernetes, Azure y Git</text>
 
-    <text y="582"><tspan class="usuario">$</tspan> open <tspan class="enlace">portfolio</tspan></text>
+    <text y="582"><tspan class="usuario">$</tspan> open <tspan class="enlace">serbantech.es</tspan></text>
     <text y="608"><tspan class="usuario">$</tspan> open <tspan class="enlace">linkedin</tspan></text>
     <text y="635"><tspan class="usuario">$</tspan> open <tspan class="enlace">contacto</tspan></text>
     <text class="comando" y="658"><tspan class="usuario">isaac@linux:</tspan><tspan class="ruta">~</tspan>$</text>
